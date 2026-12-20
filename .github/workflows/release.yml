@@ -32,7 +32,7 @@ jobs:
         uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
 
       - name: Setup changesette
-        uses: iorate/changesette/setup@2cec80318f34dfb0639342aeb8d0aec01086ab4f # v7.5.2
+        uses: iorate/changesette/setup@860e7c3b4faf86c897cb0bb3d3ce194239a2ff07 # v7.5.3
 
       - name: Bump versions
         id: version
@@ -170,7 +170,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup changesette
-        uses: iorate/changesette/setup@2cec80318f34dfb0639342aeb8d0aec01086ab4f # v7.5.2
+        uses: iorate/changesette/setup@860e7c3b4faf86c897cb0bb3d3ce194239a2ff07 # v7.5.3
 
       # Without the workflows permission, GitHub refuses a release or a tag at
       # a commit that differs from main in its workflow files. The release
